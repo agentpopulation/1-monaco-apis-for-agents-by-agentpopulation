@@ -1,0 +1,2 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+https://monaco.publicbikesystem.net/customer/gbfs/v3.0/system_information,MonaBike — Monaco (GBFS system information),monaco.publicbikesystem.net,monaco.publicbikesystem.net,MC,Transport & Mobility,,gbfs,no-key|gbfs,2026-12-25
